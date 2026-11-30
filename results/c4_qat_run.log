@@ -1,0 +1,96 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795758564.147775   15652 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795758566.433220   15652 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From <venv>\lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From <venv>\lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+I0000 00:00:1795758569.541246   15652 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From <venv>\lib\site-packages\tf_keras\src\layers\normalization\batch_normalization.py:979: The name tf.nn.fused_batch_norm is deprecated. Please use tf.compat.v1.nn.fused_batch_norm instead.
+
+<venv>\lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+�뙣移� 35,517媛� (0.87 GB) 쨌 �븰�뒿 �뙇 30,787 (鍮꾨챸 11,198) 쨌 寃�利� �뙇 3,445 쨌 寃�利� �겢由� 98 (鍮꾨챸 51) 쨌 以�鍮� 27s
+BN �젒湲� �솗�씤 : logit 理쒕�� 李� 6.10e-05
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+23_c4_qat.py:215: RuntimeWarning: overflow encountered in exp
+  s = 1 / (1 + np.exp(-logits_of(PAT[idx])))
+[�뿉�룺 0 쨌 踰붿쐞留� �꽕�젙] 寃�利� F1 0.654 쨌 R 66.7 쨌 �삤寃쎈낫 19/47 쨌 �넀�떎 1.8050
+  �뿉�룺 1 쨌 150/482 �뒪�뀦 쨌 �넀�떎 0.7635 쨌 31s
+  �뿉�룺 1 쨌 300/482 �뒪�뀦 쨌 �넀�떎 0.5560 쨌 58s
+  �뿉�룺 1 쨌 450/482 �뒪�뀦 쨌 �넀�떎 0.4867 쨌 84s
+[�뿉�룺 1] �븰�뒿 �넀�떎 0.5935 쨌 寃�利� F1 0.932 쨌 R 94.1 쨌 �삤寃쎈낫 4/47 쨌 �넀�떎 0.4729 쨌 92s
+  �뿉�룺 2 쨌 150/482 �뒪�뀦 쨌 �넀�떎 0.4398 쨌 27s
+  �뿉�룺 2 쨌 300/482 �뒪�뀦 쨌 �넀�떎 0.4073 쨌 55s
+  �뿉�룺 2 쨌 450/482 �뒪�뀦 쨌 �넀�떎 0.3814 쨌 82s
+[�뿉�룺 2] �븰�뒿 �넀�떎 0.4068 쨌 寃�利� F1 0.980 쨌 R 98.0 쨌 �삤寃쎈낫 1/47 쨌 �넀�떎 0.4109 쨌 89s
+  �뿉�룺 3 쨌 150/482 �뒪�뀦 쨌 �넀�떎 0.3629 쨌 26s
+  �뿉�룺 3 쨌 300/482 �뒪�뀦 쨌 �넀�떎 0.3475 쨌 52s
+  �뿉�룺 3 쨌 450/482 �뒪�뀦 쨌 �넀�떎 0.3362 쨌 77s
+[�뿉�룺 3] �븰�뒿 �넀�떎 0.3488 쨌 寃�利� F1 0.990 쨌 R 98.0 쨌 �삤寃쎈낫 0/47 쨌 �넀�떎 0.4133 쨌 84s
+  �뿉�룺 4 쨌 150/482 �뒪�뀦 쨌 �넀�떎 0.3235 쨌 26s
+  �뿉�룺 4 쨌 300/482 �뒪�뀦 쨌 �넀�떎 0.3102 쨌 51s
+  �뿉�룺 4 쨌 450/482 �뒪�뀦 쨌 �넀�떎 0.3166 쨌 77s
+[�뿉�룺 4] �븰�뒿 �넀�떎 0.3163 쨌 寃�利� F1 0.980 쨌 R 96.1 쨌 �삤寃쎈낫 0/47 쨌 �넀�떎 0.3630 쨌 83s
+  �뿉�룺 5 쨌 150/482 �뒪�뀦 쨌 �넀�떎 0.2963 쨌 26s
+  �뿉�룺 5 쨌 300/482 �뒪�뀦 쨌 �넀�떎 0.2891 쨌 52s
+  �뿉�룺 5 쨌 450/482 �뒪�뀦 쨌 �넀�떎 0.2848 쨌 77s
+[�뿉�룺 5] �븰�뒿 �넀�떎 0.2901 쨌 寃�利� F1 0.971 쨌 R 98.0 쨌 �삤寃쎈낫 2/47 쨌 �넀�떎 0.3613 쨌 84s
+  寃�利� 媛쒖꽑 �뾾�쓬 �넂 以묐떒
+�궗�슜 �뿉�룺 3
+<venv>\lib\site-packages\tensorflow\lite\python\convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+W0000 00:00:1795759039.168721   15652 tf_tfl_flatbuffer_helpers.cc:364] Ignored output_format.
+W0000 00:00:1795759039.168795   15652 tf_tfl_flatbuffer_helpers.cc:367] Ignored drop_control_dependency.
+I0000 00:00:1795759039.169384   15652 reader.cc:83] Reading SavedModel from: <temp>\tmpa7vuxsra
+I0000 00:00:1795759039.177124   15652 reader.cc:52] Reading meta graph with tags { serve }
+I0000 00:00:1795759039.177177   15652 reader.cc:147] Reading SavedModel debug info (if present) from: <temp>\tmpa7vuxsra
+I0000 00:00:1795759039.215161   15652 mlir_graph_optimization_pass.cc:437] MLIR V1 optimization pass is not enabled
+I0000 00:00:1795759039.220291   15652 loader.cc:236] Restoring SavedModel bundle.
+I0000 00:00:1795759039.413244   15652 loader.cc:220] Running initialization op on SavedModel bundle at path: <temp>\tmpa7vuxsra
+I0000 00:00:1795759039.463155   15652 loader.cc:471] SavedModel load for tags { serve }; Status: success: OK. Took 293787 microseconds.
+I0000 00:00:1795759039.530409   15652 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+<venv>\lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+c4_backbone_logit_qat.tflite 4.051 MB 쨌 INT8 �뀗�꽌 59媛� 쨌 �뿰�궛 {'QUANTIZE': 1, 'SHAPE': 1, 'STRIDED_SLICE': 1, 'PACK': 1, 'RESHAPE': 1, 'CONV_2D': 14, 'DEPTHWISE_CONV_2D': 13, 'MEAN': 1, 'FULLY_CONNECTED': 1, 'DEQUANTIZE': 1, 'DELEGATE': 2} 쨌 Keras QAT ���鍮� logit 理쒕�� 李� 68.5982
+23_c4_qat.py:285: RuntimeWarning: overflow encountered in exp
+  out.append(1 / (1 + np.exp(-c4_logit(fe.get_tensor(FO)[0]))))
+�젏�닔 ����옣 : �겢由� 1250 쨌 李� 43476 쨌 47s
+W0000 00:00:1795759182.942500   15652 tf_tfl_flatbuffer_helpers.cc:364] Ignored output_format.
+W0000 00:00:1795759182.942582   15652 tf_tfl_flatbuffer_helpers.cc:367] Ignored drop_control_dependency.
+I0000 00:00:1795759182.943186   15652 reader.cc:83] Reading SavedModel from: <temp>\tmpo50kqrtu
+I0000 00:00:1795759182.943729   15652 reader.cc:52] Reading meta graph with tags { serve }
+I0000 00:00:1795759182.943763   15652 reader.cc:147] Reading SavedModel debug info (if present) from: <temp>\tmpo50kqrtu
+I0000 00:00:1795759182.945246   15652 loader.cc:236] Restoring SavedModel bundle.
+I0000 00:00:1795759182.948691   15652 loader.cc:220] Running initialization op on SavedModel bundle at path: <temp>\tmpo50kqrtu
+I0000 00:00:1795759182.950758   15652 loader.cc:471] SavedModel load for tags { serve }; Status: success: OK. Took 7578 microseconds.
+I0000 00:00:1795759182.974766   15652 flatbuffer_export.cc:4302] Estimated count of arithmetic ops: 0.142 M  ops, equivalently 0.071 M  MACs
+fully_quantize: 0, inference_type: 6, input_inference_type: FLOAT32, output_inference_type: FLOAT32
+I0000 00:00:1795759183.013500   15652 flatbuffer_export.cc:4302] Estimated count of arithmetic ops: 0.142 M  ops, equivalently 0.071 M  MACs
+W0000 00:00:1795759183.013572   15652 flatbuffer_export.cc:3851] Skipping runtime version metadata in the model. This will be generated by the exporter.
+<venv>\lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+[c4    dev ] R 93.2 (233/250) P 97.1 F1 0.951 FP 7/250 | �떒怨� 100.0/95.2/84.5 | �궓 93.4 �뿬 92.1 | 援ш컙 諛뽯쭔 2
+[c4    test] R 94.8 (474/500) P 99.2 F1 0.969 FP 4/250 | �떒怨� 100.0/98.2/86.3 | �궓 95.7 �뿬 92.7 | 援ш컙 諛뽯쭔 0
+[c4_hq dev ] R 93.2 (233/250) P 96.7 F1 0.949 FP 8/250 | �떒怨� 100.0/96.4/83.3 | �궓 94.3 �뿬 86.8 | 援ш컙 諛뽯쭔 2
+[c4_hq test] R 94.8 (474/500) P 99.4 F1 0.970 FP 3/250 | �떒怨� 100.0/97.6/86.9 | �궓 96.3 �뿬 91.3 | 援ш컙 諛뽯쭔 0
+[李멸퀬 fp32  test] R 91.6 P 96.4 F1 0.939 FP 17 | �떒怨� 98.8/98.2/78.0
+[李멸퀬 c3l   test] R 80.4 P 73.4 F1 0.767 FP 146 | �떒怨� 84.3/80.1/76.8
+[李멸퀬 c3m3  test] R 90.6 P 96.4 F1 0.934 FP 17 | �떒怨� 99.4/95.8/76.8
+�젏�닔 �씪移�(�떆�뿕 李� 26,740媛�, FP32 ���鍮�) : 肄붿궗�씤 �룊洹� 0.5456 쨌 �븯�쐞 1 % 0.0097 쨌 李� �뙋�젙 諛붾�� 11.64 %
+諛고룷 �겕湲� 4.41 MB (B ���鍮� -71 %) 쨌 �쟾泥� 969s �넂 results/c4_qat.json

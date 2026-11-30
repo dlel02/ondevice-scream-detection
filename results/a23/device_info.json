@@ -1,0 +1,29 @@
+{
+ "props": {
+  "ro.product.model": "SM-A235N",
+  "ro.product.device": "a23",
+  "ro.build.version.release": "14",
+  "ro.build.version.sdk": "34",
+  "ro.soc.manufacturer": "QTI",
+  "ro.soc.model": "SM6225",
+  "ro.product.cpu.abi": "arm64-v8a"
+ },
+ "mem_total_mb": 3588.9921875,
+ "clips_on_device": "500",
+ "battery": {
+  "level": "100",
+  "temp_c": 24.8,
+  "powered": true
+ },
+ "cpu_max_khz": [
+  "1900800",
+  "1900800",
+  "1900800",
+  "1900800",
+  "2400000",
+  "2400000",
+  "2400000",
+  "2400000"
+ ],
+ "stamp": "13:56:27"
+}

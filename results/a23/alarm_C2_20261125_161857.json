@@ -1,0 +1,45 @@
+{
+ "variant": "C2",
+ "trials": 100,
+ "measured": 92,
+ "missed": 8,
+ "unmeasured": 0,
+ "mean_ms": 540.7365957282609,
+ "sd_ms": 16.766221204742,
+ "p50_ms": 540.8745570000001,
+ "p95_ms": 565.75170515,
+ "max_ms": 591.436406,
+ "min_ms": 514.003697,
+ "over_800": 0,
+ "accum_mean_ms": 487.4565096304348,
+ "decide_mean_ms": 41.75037529347824,
+ "decide_p95_ms": 62.08831465,
+ "after_input_mean_ms": 53.28008609782609,
+ "rss_base_mb": 84.84375,
+ "vmhwm_mb": 135.83203125,
+ "rule": "pool 2 · thr 0.85 · K 3",
+ "silence_s": 3,
+ "reps": 1,
+ "device": {
+  "model": "SM-A235N",
+  "device": "a23",
+  "android": "14",
+  "sdk": 34,
+  "soc": "SM6225",
+  "tflite": "org.tensorflow:tensorflow-lite:2.17.0 (XNNPACK)"
+ },
+ "stamp": "20261125_161857",
+ "meminfo_samples": 499,
+ "meminfo_peak_rss_mb": 174.59375,
+ "meminfo_peak_pss_mb": 84.0966796875,
+ "battery_before": {
+  "level": "100",
+  "temp_c": 28.2,
+  "powered": true
+ },
+ "battery_after": {
+  "level": "100",
+  "temp_c": 28.6,
+  "powered": true
+ }
+}

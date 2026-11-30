@@ -1,0 +1,28 @@
+# 다시 만들 수 있는 점수 캐시
+cache/
+__pycache__/
+*.pyc
+# 음원은 외부 데이터(재배포 불가) — 저장소에 올리지 않는다
+*.wav
+*.f32
+data/*/*.wav
+# 앱 빌드 산출물
+android_app/devdata/*
+!android_app/devdata/*.csv
+**/build/
+**/.gradle/
+**/.kotlin/
+**/local.properties
+*.apk
+# 로컬 Python 환경 · IDE 설정
+.venv/
+venv/
+.idea/
+.vscode/
+# 인증 정보 · 서명 키는 배포하지 않는다
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.key

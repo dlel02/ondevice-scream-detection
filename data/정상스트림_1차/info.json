@@ -1,0 +1,45 @@
+{
+ "duration_s": 3600.0,
+ "sr": 16000,
+ "n_windows": 7383,
+ "zones": [
+  {
+   "stage": "1",
+   "start_s": 0.0,
+   "end_s": 1200.0,
+   "gain": 0.03534745365187133,
+   "bed_dbfs": -48.580384033912544,
+   "voices": 83,
+   "voice_s": 297.96799999999985
+  },
+  {
+   "stage": "2",
+   "start_s": 1200.0,
+   "end_s": 2400.0,
+   "gain": 0.11908446461388096,
+   "bed_dbfs": -39.19954978400299,
+   "voices": 83,
+   "voice_s": 307.1860000000024
+  },
+  {
+   "stage": "3",
+   "start_s": 2400.0,
+   "end_s": 3600.0,
+   "gain": 0.3102612498406612,
+   "bed_dbfs": -30.529074148373564,
+   "voices": 84,
+   "voice_s": 304.99199999999973
+  }
+ ],
+ "zone_ramp_s": 2.0,
+ "bed_files": 54,
+ "noise_keep": 311,
+ "noise_keep_h": 5.421315833333333,
+ "voices": 250,
+ "voice_s": 910.13925,
+ "voice_ratio": 0.2528164583333333,
+ "min_gap_s": 2.0,
+ "xfade_s": 0.05,
+ "speech_filter": "YAMNet FP32 class 0 >= 0.5 ratio <= 0.0",
+ "seed": 20261126
+}

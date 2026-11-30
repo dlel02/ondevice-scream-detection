@@ -1,0 +1,7 @@
+{
+ "params": 70977,
+ "n_samples": 134213,
+ "epochs": 27,
+ "zero_out": 0.2622,
+ "tflite_kb": 279
+}

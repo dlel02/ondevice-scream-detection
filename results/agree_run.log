@@ -1,0 +1,11 @@
+fp16 {'cos_mean': 0.99999, 'cos_p1': 0.99988, 'cos_min': 0.98068, 'prob_absdiff_mean': 0.00121, 'prob_absdiff_p99': 0.0097, 'flip_thr': 0.08601, 'n_win': 26740}
+dint8 {'cos_mean': 0.95452, 'cos_p1': 0.46239, 'cos_min': 0.00072, 'prob_absdiff_mean': 0.07342, 'prob_absdiff_p99': 0.61933, 'flip_thr': 5.7442, 'n_win': 26740}
+stock {'cos_mean': 0.71593, 'cos_p1': 0.09191, 'cos_min': 0.00193, 'prob_absdiff_mean': 0.20661, 'prob_absdiff_p99': 0.88554, 'flip_thr': 13.44054, 'n_win': 26740}
+c3s {'cos_mean': 0.43866, 'cos_p1': 0.00503, 'cos_min': 0.0, 'prob_absdiff_mean': 0.33612, 'prob_absdiff_p99': 0.99224, 'flip_thr': 31.62304, 'n_win': 26740}
+c3w {'cos_mean': 0.20526, 'cos_p1': 0.0, 'cos_min': 0.0, 'prob_absdiff_mean': 0.37971, 'prob_absdiff_p99': 0.99376, 'flip_thr': 34.89529, 'n_win': 26740}
+c3l {'cos_mean': 0.4464, 'cos_p1': 0.01414, 'cos_min': 0.00027, 'prob_absdiff_mean': 0.33642, 'prob_absdiff_p99': 0.99173, 'flip_thr': 32.08676, 'n_win': 26740}
+c3lw {'cos_mean': 0.22069, 'cos_p1': 0.00075, 'cos_min': 0.0, 'prob_absdiff_mean': 0.37773, 'prob_absdiff_p99': 0.99331, 'flip_thr': 35.29918, 'n_win': 26740}
+c3m1 {'cos_mean': 0.44682, 'cos_p1': 0.0141, 'cos_min': 0.00027, 'prob_absdiff_mean': 0.33664, 'prob_absdiff_p99': 0.99175, 'flip_thr': 32.16904, 'n_win': 26740}
+c3m2 {'cos_mean': 0.45001, 'cos_p1': 0.01616, 'cos_min': 0.0004, 'prob_absdiff_mean': 0.3376, 'prob_absdiff_p99': 0.99205, 'flip_thr': 32.62902, 'n_win': 26740}
+c3m3 {'cos_mean': 0.97768, 'cos_p1': 0.8351, 'cos_min': 0.47852, 'prob_absdiff_mean': 0.05304, 'prob_absdiff_p99': 0.39359, 'flip_thr': 3.47794, 'n_win': 26740}
+c3a16 {'cos_mean': 0.99618, 'cos_p1': 0.968, 'cos_min': 0.57881, 'prob_absdiff_mean': 0.02207, 'prob_absdiff_p99': 0.17057, 'flip_thr': 1.43231, 'n_win': 26740}

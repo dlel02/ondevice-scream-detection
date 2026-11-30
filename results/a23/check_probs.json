@@ -1,0 +1,37 @@
+{
+ "B": {
+  "max_abs_diff": 9.253621101379395e-06,
+  "mean_abs_diff": 2.7311314482301216e-07,
+  "decision_agree_pct": 100.0
+ },
+ "C1": {
+  "max_abs_diff": 3.337860107421875e-06,
+  "mean_abs_diff": 2.797957944601555e-07,
+  "decision_agree_pct": 100.0
+ },
+ "C2": {
+  "max_abs_diff": 0.6520845890045166,
+  "mean_abs_diff": 0.03379481682497374,
+  "decision_agree_pct": 98.23529411764706
+ },
+ "C3L": {
+  "max_abs_diff": 9.238719940185547e-07,
+  "mean_abs_diff": 6.17322607864312e-08,
+  "decision_agree_pct": 100.0
+ },
+ "C3M3": {
+  "max_abs_diff": 1.0728836059570312e-06,
+  "mean_abs_diff": 9.957564579249889e-08,
+  "decision_agree_pct": 100.0
+ },
+ "C4": {
+  "max_abs_diff": 5.960464477539062e-07,
+  "mean_abs_diff": 3.204060763463004e-08,
+  "decision_agree_pct": 100.0
+ },
+ "C3A16": {
+  "max_abs_diff": 0.0172061026096344,
+  "mean_abs_diff": 0.0010414873942828113,
+  "decision_agree_pct": 99.80392156862746
+ }
+}

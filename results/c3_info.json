@@ -1,0 +1,53 @@
+{
+ "rep_windows": 400,
+ "keras_vs_hub_cos_min": 0.9999998807907104,
+ "layer_rmse_scale": {
+  "model_1/reshape_1/Reshape": 0.2886630990021312,
+  "model_1/layer1/conv/Conv2D1": 0.3062362312313245,
+  "model_1/layer2/depthwise_conv/depthwise1": 0.2145615915748641,
+  "model_1/layer2/pointwise_conv/Conv2D1": 0.22361354035421904,
+  "model_1/layer3/depthwise_conv/depthwise1": 0.21044477974908393,
+  "model_1/layer3/pointwise_conv/Conv2D1": 0.2364316761367156,
+  "model_1/layer4/depthwise_conv/depthwise1": 0.21674986942800864,
+  "model_1/layer4/pointwise_conv/Conv2D1": 0.22797973648780928,
+  "model_1/layer5/depthwise_conv/depthwise1": 0.20193261981862504,
+  "model_1/layer5/pointwise_conv/Conv2D1": 0.21806936687701176,
+  "model_1/layer6/depthwise_conv/depthwise1": 0.20800549701995263,
+  "model_1/layer6/pointwise_conv/Conv2D1": 0.23817544111131791,
+  "model_1/layer7/depthwise_conv/depthwise1": 0.21121550138862155,
+  "model_1/layer7/pointwise_conv/Conv2D1": 0.24559389895317157,
+  "model_1/layer8/depthwise_conv/depthwise1": 0.20937468326105094,
+  "model_1/layer8/pointwise_conv/Conv2D1": 0.27922210814673304,
+  "model_1/layer9/depthwise_conv/depthwise1": 0.20529860698053887,
+  "model_1/layer9/pointwise_conv/Conv2D1": 0.2676619953220436,
+  "model_1/layer10/depthwise_conv/depthwise1": 0.20488679711169264,
+  "model_1/layer10/pointwise_conv/Conv2D1": 0.21566020095646668,
+  "model_1/layer11/depthwise_conv/depthwise1": 0.19856673868695293,
+  "model_1/layer11/pointwise_conv/Conv2D1": 0.19435378491686822,
+  "model_1/layer12/depthwise_conv/depthwise1": 0.1895013139379746,
+  "model_1/layer12/pointwise_conv/Conv2D1": 0.2496163734923601,
+  "model_1/layer13/depthwise_conv/depthwise1": 0.15645580729741573,
+  "model_1/layer13/pointwise_conv/Conv2D1": 0.21595045040543437,
+  "model_1/layer14/depthwise_conv/depthwise1": 2.207785374827139,
+  "model_1/layer14/pointwise_conv/Conv2D1": 0.7615118754457593,
+  "model_1/global_average_pooling2d_1/Mean": 0.268514987273661,
+  "StatefulPartitionedCall:0": 0.299979106164739
+ },
+ "denylisted": {
+  "c3_backbone_logit_m1": 1,
+  "c3_backbone_logit_m2": 4,
+  "c3_backbone_logit_m3": 8
+ },
+ "sizes_mb": {
+  "c3_frontend_fp32": 0.073544,
+  "c3_backbone_int8": 4.059136,
+  "c3_whole_int8": 4.083456,
+  "c3_backbone_logit_int8": 4.05932,
+  "c3_whole_logit_int8": 4.08364,
+  "c3_backbone_logit_m1": 4.062032,
+  "c3_backbone_logit_m2": 8.770784,
+  "c3_backbone_logit_m3": 11.096016,
+  "c3_backbone_logit_a16": 4.19808,
+  "head_int8": 0.077632
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "score_below_1_256_pct": 92.9191101629827,
+ "n_patches": 604,
+ "activations": {
+  "layer2/pointwise_conv/relu": {
+   "tensor_max": 13.580489158630371,
+   "channel_max_median": 6.632606506347656,
+   "ratio": 2.047534227371216,
+   "zero_pct": 45.6521495288571
+  },
+  "layer3/pointwise_conv/relu": {
+   "tensor_max": 10.680234909057617,
+   "channel_max_median": 5.901340484619141,
+   "ratio": 1.8097981214523315,
+   "zero_pct": 44.94911177005726
+  },
+  "layer4/pointwise_conv/relu": {
+   "tensor_max": 14.169569969177246,
+   "channel_max_median": 5.3581037521362305,
+   "ratio": 2.6445119380950928,
+   "zero_pct": 43.78244429497792
+  },
+  "layer5/pointwise_conv/relu": {
+   "tensor_max": 10.277246475219727,
+   "channel_max_median": 4.759474277496338,
+   "ratio": 2.1593239307403564,
+   "zero_pct": 48.71032580108306
+  },
+  "layer6/pointwise_conv/relu": {
+   "tensor_max": 7.850888252258301,
+   "channel_max_median": 4.635637283325195,
+   "ratio": 1.693594217300415,
+   "zero_pct": 46.46244680644661
+  },
+  "layer7/pointwise_conv/relu": {
+   "tensor_max": 7.345583915710449,
+   "channel_max_median": 4.001772880554199,
+   "ratio": 1.8355823755264282,
+   "zero_pct": 54.162462920805744
+  },
+  "layer8/pointwise_conv/relu": {
+   "tensor_max": 6.030184745788574,
+   "channel_max_median": 3.8077797889709473,
+   "ratio": 1.583648443222046,
+   "zero_pct": 50.782624301531456
+  },
+  "layer9/pointwise_conv/relu": {
+   "tensor_max": 7.662378787994385,
+   "channel_max_median": 3.7107863426208496,
+   "ratio": 2.0648934841156006,
+   "zero_pct": 47.749338718439574
+  },
+  "layer10/pointwise_conv/relu": {
+   "tensor_max": 16.418601989746094,
+   "channel_max_median": 4.058102607727051,
+   "ratio": 4.045881271362305,
+   "zero_pct": 50.785130380794705
+  },
+  "layer11/pointwise_conv/relu": {
+   "tensor_max": 22.89942169189453,
+   "channel_max_median": 17.953510284423828,
+   "ratio": 1.275484323501587,
+   "zero_pct": 55.315865691397626
+  },
+  "layer12/pointwise_conv/relu": {
+   "tensor_max": 25.263240814208984,
+   "channel_max_median": 1.1634711027145386,
+   "ratio": 21.713682174682617,
+   "zero_pct": 46.26898691880519
+  },
+  "layer13/pointwise_conv/relu": {
+   "tensor_max": 13.979964256286621,
+   "channel_max_median": 0.2247094362974167,
+   "ratio": 62.21351623535156,
+   "zero_pct": 39.23455716232064
+  },
+  "layer14/pointwise_conv/relu": {
+   "tensor_max": 8.09033203125,
+   "channel_max_median": 0.6374655961990356,
+   "ratio": 12.691401481628418,
+   "zero_pct": 91.03109262900111
+  },
+  "layer14/depthwise_conv/relu": {
+   "tensor_max": 4.478145599365234,
+   "channel_max_median": 0.028397805988788605,
+   "ratio": 157.693359375,
+   "zero_pct": 81.54851985030353
+  }
+ }
+}

@@ -1,0 +1,8 @@
+# Python 3.10 (측정 시 3.10.9) · Windows 11에서 실행
+tensorflow==2.21.0
+tf_keras==2.21.0
+tensorflow-hub==0.16.1
+tensorflow-model-optimization==0.8.1
+numpy==2.2.6
+scipy==1.15.3
+h5py==3.14.0

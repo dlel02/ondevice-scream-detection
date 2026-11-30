@@ -1,0 +1,76 @@
+{
+ "factory_scream": {
+  "n": 500,
+  "note": "시험 비명 원음 500 + 스트림용 세션 소음(원래 크기), 시험셋 합성 방식",
+  "results": {
+   "B_v1": {
+    "recall": 95.39999999999999,
+    "recall_1": 100.0,
+    "recall_2": 98.19277108433735,
+    "recall_3": 88.09523809523809,
+    "outside_only": 1
+   },
+   "B_v2": {
+    "recall": 95.6,
+    "recall_1": 99.3975903614458,
+    "recall_2": 97.59036144578313,
+    "recall_3": 89.88095238095238,
+    "outside_only": 3
+   },
+   "C2_v1": {
+    "recall": 96.6,
+    "recall_1": 99.3975903614458,
+    "recall_2": 98.19277108433735,
+    "recall_3": 92.26190476190477,
+    "outside_only": 2
+   },
+   "C2_v2": {
+    "recall": 96.6,
+    "recall_1": 99.3975903614458,
+    "recall_2": 97.59036144578313,
+    "recall_3": 92.85714285714286,
+    "outside_only": 1
+   }
+  }
+ },
+ "train_session_heldout": {
+  "same_file": {
+   "label": "같은 파일의 다른 구간",
+   "chunks": 567,
+   "files": 69,
+   "minutes": 94.5,
+   "windows": 10773,
+   "results": {
+    "v1": {
+     "alarms": 78,
+     "fa_per_h": 49.523809523809526,
+     "window_above_pct": 9.978650329527522
+    },
+    "v2": {
+     "alarms": 1,
+     "fa_per_h": 0.6349206349206349,
+     "window_above_pct": 0.8075744917850181
+    }
+   }
+  },
+  "unused_file": {
+   "label": "학습에 안 쓴 파일(같은 세션)",
+   "chunks": 143,
+   "files": 131,
+   "minutes": 23.833333333333332,
+   "windows": 2717,
+   "results": {
+    "v1": {
+     "alarms": 6,
+     "fa_per_h": 15.104895104895105,
+     "window_above_pct": 5.704821494295179
+    },
+    "v2": {
+     "alarms": 0,
+     "fa_per_h": 0.0,
+     "window_above_pct": 0.4048582995951417
+    }
+   }
+  }
+ }
+}
