@@ -205,8 +205,44 @@ def stream(variants, head=""):
     sh(f"am force-stop {PKG}")
 
 
+def power_start(variants, minutes=60, rest=5):
+    """전력 : 앱을 전력 모드로 띄워 둔다. 앱은 USB가 뽑힐 때까지 기다렸다가 실험군마다 휴지 rest분 → minutes분 실시간 구동.
+    측정 중에는 adb가 끊기므로 끝난 뒤 USB를 다시 꽂고 'power pull' 로 회수한다(12/8 추가)."""
+    apk = APP / "app" / "build" / "outputs" / "apk" / "release" / "app-release.apk"
+    print(now(), "재설치(전력 모드 포함)"); adb("install", "-r", str(apk), timeout=900)
+    assert sh(f"ls {DEV}/fah/stream_mix.wav").strip().endswith("stream_mix.wav"), "기기에 stream_mix.wav 없음 — stream 명령으로 먼저 전송"
+    if not ensure_screen():
+        print(now(), "화면 잠금이 해제되지 않음 — 기기 잠금을 풀어 주세요"); return
+    sh(f"am force-stop {PKG}"); sh(f"rm -f {DEV}/results/power.done {DEV}/results/error.txt"); time.sleep(2)
+    adb("shell", "am", "start", "-W", "-n", f"{PKG}/.MainActivity", "--es", "mode", "power", "--es", "variants", ",".join(variants),
+        "--ei", "minutes", str(minutes), "--ei", "rest", str(rest), "--ei", "waitunplug", "1")
+    b = battery()
+    hours = len(variants) * (minutes + rest) / 60
+    print(now(), f"전력 모드 시작 대기 : {' → '.join(variants)} · 각 휴지 {rest}분 + {minutes}분 (약 {hours:.1f}시간) · 배터리 {b['level']} % · {b['temp_c']} ℃")
+    print("  ▶ 지금 USB 케이블을 뽑으면 측정이 시작됩니다. 화면이 '측정 완료'가 되면 USB를 다시 꽂고 'python 13_a23_measure.py power pull'.")
+
+
+def power_pull():
+    done = sh(f"cat {DEV}/results/power.done").strip()
+    if not done.startswith("["):
+        err = sh(f"cat {DEV}/results/error.txt").strip()
+        print(now(), "아직 끝나지 않음" + (f" — 앱 오류 : {err[:500]}" if err else "")); return
+    for n in json.loads(done):
+        pull(n); print(now(), "회수", n)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
+    if cmd == "power":
+        sub = sys.argv[2] if len(sys.argv) > 2 else "pull"
+        if sub == "start":
+            a = sys.argv[3:]
+            nums = [int(x.split("=")[1]) for x in a if "=" in x]
+            power_start([x for x in a if "=" not in x] or ["IDLE", "B", "C4"],
+                        *(nums[:2]))
+        else:
+            power_pull()
+        sys.exit(0)
     if cmd == "setup":
         setup()
     elif cmd == "bench":

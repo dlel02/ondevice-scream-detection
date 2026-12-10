@@ -1,0 +1,67 @@
+{
+ "variants": [
+  "IDLE",
+  "B",
+  "C4"
+ ],
+ "minutes": 60,
+ "rest_min": 5,
+ "unplugged_at_start": true,
+ "brightness": 0.5,
+ "input": "fah\/stream_mix.wav 실시간",
+ "rule": "pool 2 · thr 0.85 · K 3",
+ "runs": [
+  {
+   "variant": "IDLE",
+   "minutes": 60,
+   "wall_s": 3599.702626544,
+   "hops": 7384,
+   "windows": 0,
+   "cpu_s": 17.43,
+   "cpu_util_pct_of_one_core": 0.4842066639469656,
+   "infer_mean_ms": 0,
+   "infer_max_ms": 0,
+   "late_hops": 0,
+   "alarm_rising_edges": 0,
+   "probs_file": ""
+  },
+  {
+   "variant": "B",
+   "minutes": 60,
+   "wall_s": 3599.763644461,
+   "hops": 7384,
+   "windows": 7383,
+   "cpu_s": 380.48,
+   "cpu_util_pct_of_one_core": 10.569582827623952,
+   "infer_mean_ms": 52.178728045509956,
+   "infer_max_ms": 62.509219,
+   "late_hops": 0,
+   "alarm_rising_edges": 160,
+   "probs_file": "power_B_20261209_014854.csv"
+  },
+  {
+   "variant": "C4",
+   "minutes": 60,
+   "wall_s": 3599.745607377,
+   "hops": 7384,
+   "windows": 7383,
+   "cpu_s": 274.26,
+   "cpu_util_pct_of_one_core": 7.618871717989067,
+   "infer_mean_ms": 36.783407152783425,
+   "infer_max_ms": 55.229219,
+   "late_hops": 0,
+   "alarm_rising_edges": 64,
+   "probs_file": "power_C4_20261209_014854.csv"
+  }
+ ],
+ "log": "power_log_20261209_014854.csv",
+ "device": {
+  "model": "SM-A235N",
+  "device": "a23",
+  "android": "14",
+  "sdk": 34,
+  "soc": "SM6225",
+  "tflite": "org.tensorflow:tensorflow-lite:2.17.0 (XNNPACK)"
+ },
+ "stamp": "20261209_014854"
+}

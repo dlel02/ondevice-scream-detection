@@ -1,0 +1,82 @@
+{
+ "sr": 16000,
+ "duration_s": 52.5,
+ "segments": [
+  {
+   "kind": "silence",
+   "label": "재생 없음 (주변 소리)",
+   "start_s": 0.0,
+   "end_s": 4.0
+  },
+  {
+   "kind": "normal",
+   "label": "정상 — 작업장 대화 + 식품공장 소음",
+   "start_s": 4.0,
+   "end_s": 12.0,
+   "file": "test_normal_s2_116.wav",
+   "clip_span_s": [
+    3.0,
+    11.0
+   ]
+  },
+  {
+   "kind": "silence",
+   "label": "재생 없음",
+   "start_s": 12.0,
+   "end_s": 14.0
+  },
+  {
+   "kind": "scream",
+   "label": "비명 — 식품공장 소음 위 (SNR 12 dB)",
+   "start_s": 14.0,
+   "end_s": 25.0,
+   "file": "test_scream_s2_451_snr_+12.03dB.wav",
+   "clip_span_s": [
+    3.0,
+    14.0
+   ],
+   "scream_from_s": 16.0
+  },
+  {
+   "kind": "silence",
+   "label": "재생 없음",
+   "start_s": 25.0,
+   "end_s": 28.0
+  },
+  {
+   "kind": "normal",
+   "label": "정상 — 작업장 대화 + 물류창고 소음",
+   "start_s": 28.0,
+   "end_s": 36.0,
+   "file": "test_normal_s2_185.wav",
+   "clip_span_s": [
+    3.0,
+    11.0
+   ]
+  },
+  {
+   "kind": "silence",
+   "label": "재생 없음",
+   "start_s": 36.0,
+   "end_s": 38.0
+  },
+  {
+   "kind": "scream",
+   "label": "비명 — 물류창고 소음 위 (SNR 19 dB)",
+   "start_s": 38.0,
+   "end_s": 48.5,
+   "file": "test_scream_s2_342_snr_+18.90dB.wav",
+   "clip_span_s": [
+    3.0,
+    13.5
+   ],
+   "scream_from_s": 40.0
+  },
+  {
+   "kind": "silence",
+   "label": "재생 없음 (주변 소리)",
+   "start_s": 48.5,
+   "end_s": 52.5
+  }
+ ]
+}

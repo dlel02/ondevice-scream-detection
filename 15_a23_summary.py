@@ -1,6 +1,7 @@
 """A23 실측 결과 요약 → results/a23/summary.json
 창당 지연 : bench_runs.jsonl 실험군별 첫 측정(B는 마지막 재측정도 함께 기록)
-알림 지연 · 피크 메모리 : alarm_*.json (B 1,000회 본 측정, 나머지 100회) · 같은 조건 비교용으로 앞 100회 집계도 계산"""
+알림 지연 · 피크 메모리 : alarm_*.json 실험군별 메모리 샘플링을 한 가장 긴 측정 (12/8~9 전 실험군 1,000회, C3A16만 100회)
+          · 같은 조건 비교용으로 앞 100회 집계도 계산"""
 import csv, io, json, sys, pathlib, statistics as st
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
@@ -55,7 +56,7 @@ for v in VARS + [x for x in ("C4",) if list(D.glob(f"alarm_{x}_*.json"))]:      
                     peak_rss_mb=j["meminfo_peak_rss_mb"], peak_pss_mb=j["meminfo_peak_pss_mb"], vmhwm_mb=j["vmhwm_mb"],
                     first100=dict(detected=len(d100), mean_ms=st.mean(float(r["alarm_latency_ms"]) for r in d100),
                                   decide_mean_ms=st.mean(float(r["decide_ms"]) for r in d100)))
-    if v == "B":
+    if len(rows) >= 1000:
         stages = {}
         for s in "123":
             rr = [r for r in rows if r["stage"] == s]
@@ -81,7 +82,7 @@ for v in VARS:
           f"판정 {a['decide_mean_ms']:5.1f} ms · 피크 RSS {a['peak_rss_mb']:.1f} MB · PSS {a['peak_pss_mb']:.1f} MB")
 if "C4" in alarm:
     a = alarm["C4"]
-    print(f"[11/27] C4     알림 {a['mean_ms']:6.1f} ms ({a['measured']}/{a['trials']}) · 판정 {a['decide_mean_ms']:5.1f} ms · "
+    print(f"C4     알림 {a['mean_ms']:6.1f} ms ({a['measured']}/{a['trials']}) · 판정 {a['decide_mean_ms']:5.1f} ms · "
           f"피크 RSS {a['peak_rss_mb']:.1f} MB · PSS {a['peak_pss_mb']:.1f} MB")
 for v, e in bench_1127.items():
     print(f"[11/27] {v:6s} 창당 {e['mean_ms']:6.2f} ms ({e['vs_B_pct']:+5.1f} %, {len(e['runs'])}회) · 크기 {e['model_mb']:.1f} MB ({e['size_vs_B_pct']:+.0f} %)")

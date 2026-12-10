@@ -1,0 +1,11 @@
+{
+ "variant": "C4",
+ "offset_dev_minus_pc_ms": -424491.9,
+ "play_start_pc": 1796804248.2355125,
+ "play_start_dev_ms": 1796803823743.6,
+ "play_wall_s": 52.67,
+ "rec_start_dev_ms": null,
+ "lead_s": 3.0,
+ "tail_s": 4.0,
+ "alarms_audio_t": []
+}

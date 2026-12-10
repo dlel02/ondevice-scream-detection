@@ -1,0 +1,96 @@
+[
+ {
+  "label": "재생 없음 (주변 소리)",
+  "kind": "silence",
+  "start_s": 0.0,
+  "end_s": 4.0,
+  "windows": 8,
+  "max_prob": 0.0,
+  "mean_level": -56.5,
+  "alarms": []
+ },
+ {
+  "label": "정상 — 작업장 대화 + 식품공장 소음",
+  "kind": "normal",
+  "start_s": 4.0,
+  "end_s": 12.0,
+  "windows": 16,
+  "max_prob": 0.556,
+  "mean_level": -34.0,
+  "alarms": []
+ },
+ {
+  "label": "재생 없음",
+  "kind": "silence",
+  "start_s": 12.0,
+  "end_s": 14.0,
+  "windows": 4,
+  "max_prob": 0.267,
+  "mean_level": -53.7,
+  "alarms": []
+ },
+ {
+  "label": "비명 — 식품공장 소음 위 (SNR 12 dB)",
+  "kind": "scream",
+  "start_s": 14.0,
+  "end_s": 25.0,
+  "windows": 23,
+  "max_prob": 1.0,
+  "mean_level": -26.2,
+  "alarms": [
+   17.531
+  ]
+ },
+ {
+  "label": "재생 없음",
+  "kind": "silence",
+  "start_s": 25.0,
+  "end_s": 28.0,
+  "windows": 6,
+  "max_prob": 1.0,
+  "mean_level": -56.4,
+  "alarms": []
+ },
+ {
+  "label": "정상 — 작업장 대화 + 물류창고 소음",
+  "kind": "normal",
+  "start_s": 28.0,
+  "end_s": 36.0,
+  "windows": 16,
+  "max_prob": 0.954,
+  "mean_level": -36.0,
+  "alarms": []
+ },
+ {
+  "label": "재생 없음",
+  "kind": "silence",
+  "start_s": 36.0,
+  "end_s": 38.0,
+  "windows": 4,
+  "max_prob": 0.125,
+  "mean_level": -51.7,
+  "alarms": []
+ },
+ {
+  "label": "비명 — 물류창고 소음 위 (SNR 19 dB)",
+  "kind": "scream",
+  "start_s": 38.0,
+  "end_s": 48.5,
+  "windows": 22,
+  "max_prob": 1.0,
+  "mean_level": -39.3,
+  "alarms": [
+   42.885
+  ]
+ },
+ {
+  "label": "재생 없음 (주변 소리)",
+  "kind": "silence",
+  "start_s": 48.5,
+  "end_s": 52.5,
+  "windows": 8,
+  "max_prob": 0.18,
+  "mean_level": -55.3,
+  "alarms": []
+ }
+]

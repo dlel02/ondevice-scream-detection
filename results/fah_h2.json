@@ -912,7 +912,21 @@
       "bed_file": "03_04_709_221107_0009_NS.wav",
       "offset_s": 82.37
      }
-    ]
+    ],
+    "by_stage": {
+     "1": {
+      "alarms": 57,
+      "fa_per_h": 171.0
+     },
+     "2": {
+      "alarms": 35,
+      "fa_per_h": 105.0
+     },
+     "3": {
+      "alarms": 12,
+      "fa_per_h": 36.0
+     }
+    }
    },
    "device_noise": {
     "windows": 7383,
@@ -1758,7 +1772,21 @@
       "bed_file": "03_04_709_221107_0009_NS.wav",
       "offset_s": 82.37
      }
-    ]
+    ],
+    "by_stage": {
+     "1": {
+      "alarms": 57,
+      "fa_per_h": 171.0
+     },
+     "2": {
+      "alarms": 35,
+      "fa_per_h": 105.0
+     },
+     "3": {
+      "alarms": 12,
+      "fa_per_h": 36.0
+     }
+    }
    },
    "device_vs_pc_noise": {
     "max_abs_diff": 0.00045492790648116177,
@@ -2584,6 +2612,20 @@
       "test_clip": "test_normal_s3_235.wav"
      }
     ],
+    "by_stage": {
+     "1": {
+      "alarms": 47,
+      "fa_per_h": 141.0
+     },
+     "2": {
+      "alarms": 30,
+      "fa_per_h": 90.0
+     },
+     "3": {
+      "alarms": 14,
+      "fa_per_h": 42.0
+     }
+    },
     "voices_alarmed": 39,
     "voices_alarmed_by_stage": {
      "1": 18,
@@ -3400,6 +3442,20 @@
       "test_clip": "test_normal_s3_235.wav"
      }
     ],
+    "by_stage": {
+     "1": {
+      "alarms": 47,
+      "fa_per_h": 141.0
+     },
+     "2": {
+      "alarms": 30,
+      "fa_per_h": 90.0
+     },
+     "3": {
+      "alarms": 13,
+      "fa_per_h": 39.0
+     }
+    },
     "voices_alarmed": 38,
     "voices_alarmed_by_stage": {
      "1": 18,
@@ -4388,7 +4444,21 @@
       "bed_file": "03_04_709_221107_0009_NS.wav",
       "offset_s": 114.54
      }
-    ]
+    ],
+    "by_stage": {
+     "1": {
+      "alarms": 59,
+      "fa_per_h": 177.0
+     },
+     "2": {
+      "alarms": 32,
+      "fa_per_h": 96.0
+     },
+     "3": {
+      "alarms": 29,
+      "fa_per_h": 87.0
+     }
+    }
    },
    "device_noise": {
     "windows": 7383,
@@ -5362,7 +5432,21 @@
       "bed_file": "03_04_709_221107_0009_NS.wav",
       "offset_s": 125.27
      }
-    ]
+    ],
+    "by_stage": {
+     "1": {
+      "alarms": 55,
+      "fa_per_h": 165.0
+     },
+     "2": {
+      "alarms": 32,
+      "fa_per_h": 96.0
+     },
+     "3": {
+      "alarms": 33,
+      "fa_per_h": 99.0
+     }
+    }
    },
    "device_vs_pc_noise": {
     "max_abs_diff": 0.8852540656096504,
@@ -6276,6 +6360,20 @@
       "offset_s": 114.54
      }
     ],
+    "by_stage": {
+     "1": {
+      "alarms": 48,
+      "fa_per_h": 144.0
+     },
+     "2": {
+      "alarms": 29,
+      "fa_per_h": 87.0
+     },
+     "3": {
+      "alarms": 24,
+      "fa_per_h": 72.0
+     }
+    },
     "voices_alarmed": 43,
     "voices_alarmed_by_stage": {
      "1": 16,
@@ -7246,6 +7344,20 @@
       "test_clip": "test_normal_s3_235.wav"
      }
     ],
+    "by_stage": {
+     "1": {
+      "alarms": 46,
+      "fa_per_h": 138.0
+     },
+     "2": {
+      "alarms": 30,
+      "fa_per_h": 90.0
+     },
+     "3": {
+      "alarms": 31,
+      "fa_per_h": 93.0
+     }
+    },
     "voices_alarmed": 47,
     "voices_alarmed_by_stage": {
      "1": 16,

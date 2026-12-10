@@ -1,0 +1,2081 @@
+{
+ "rule": {
+  "pool": 2,
+  "thr": 0.85,
+  "K": 3,
+  "refractory_s": 5.0
+ },
+ "families": {
+  "P1": {
+   "source": "pooled",
+   "m": 1
+  },
+  "U1": {
+   "source": "single",
+   "m": 1
+  },
+  "P2": {
+   "source": "pooled",
+   "m": 2
+  },
+  "U2": {
+   "source": "single",
+   "m": 2
+  }
+ },
+ "selection": {
+  "by": "B 개발셋 정상 오경보 증가 ≤ 2건 중 가장 낮은 T",
+  "base_dev_fp_B": 8
+ },
+ "base": {
+  "B": {
+   "short": 32.5,
+   "test": {
+    "recall": 91.6,
+    "fp": 17,
+    "n_normal": 250,
+    "stage1": 98.8,
+    "stage2": 98.2,
+    "stage3": 78.0
+   },
+   "dev": {
+    "recall": 89.2,
+    "fp": 8,
+    "n_normal": 250,
+    "stage1": 97.6,
+    "stage2": 94.0,
+    "stage3": 76.2
+   },
+   "fah_noise": 143.0,
+   "fah_mix": 132.0
+  },
+  "C2": {
+   "short": 34.2,
+   "test": {
+    "recall": 92.2,
+    "fp": 22,
+    "n_normal": 250,
+    "stage1": 98.8,
+    "stage2": 95.8,
+    "stage3": 82.1
+   },
+   "dev": {
+    "recall": 90.8,
+    "fp": 22,
+    "n_normal": 250,
+    "stage1": 95.2,
+    "stage2": 92.8,
+    "stage3": 84.5
+   },
+   "fah_noise": 159.0,
+   "fah_mix": 139.0
+  },
+  "C4": {
+   "short": 39.3,
+   "test": {
+    "recall": 94.8,
+    "fp": 4,
+    "n_normal": 250,
+    "stage1": 100.0,
+    "stage2": 98.2,
+    "stage3": 86.3
+   },
+   "dev": {
+    "recall": 93.2,
+    "fp": 7,
+    "n_normal": 250,
+    "stage1": 100.0,
+    "stage2": 95.2,
+    "stage3": 84.5
+   },
+   "fah_noise": 56.0,
+   "fah_mix": 58.0
+  }
+ },
+ "chosen": {
+  "P1": null,
+  "U1": null,
+  "P2": {
+   "T": 0.995,
+   "dev_B": {
+    "recall": 90.0,
+    "fp": 9,
+    "n_normal": 250,
+    "stage1": 98.8,
+    "stage2": 95.2,
+    "stage3": 76.2
+   },
+   "dev_C4": {
+    "recall": 96.0,
+    "fp": 10,
+    "n_normal": 250,
+    "stage1": 100.0,
+    "stage2": 98.8,
+    "stage3": 89.3
+   },
+   "B": {
+    "short": 35.0,
+    "test": {
+     "recall": 93.0,
+     "fp": 18,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 99.4,
+     "stage3": 79.8
+    },
+    "fah_noise": 146.0,
+    "fah_mix": 136.0
+   },
+   "C2": {
+    "short": 37.6,
+    "test": {
+     "recall": 93.4,
+     "fp": 23,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 96.4,
+     "stage3": 83.9
+    },
+    "fah_noise": 161.0,
+    "fah_mix": 142.0
+   },
+   "C4": {
+    "short": 55.6,
+    "test": {
+     "recall": 96.0,
+     "fp": 8,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 99.4,
+     "stage3": 88.7
+    },
+    "fah_noise": 61.0,
+    "fah_mix": 63.0
+   }
+  },
+  "U2": {
+   "T": 0.95,
+   "dev_B": {
+    "recall": 91.2,
+    "fp": 10,
+    "n_normal": 250,
+    "stage1": 98.8,
+    "stage2": 95.2,
+    "stage3": 79.8
+   },
+   "dev_C4": {
+    "recall": 94.4,
+    "fp": 8,
+    "n_normal": 250,
+    "stage1": 100.0,
+    "stage2": 97.6,
+    "stage3": 85.7
+   },
+   "B": {
+    "short": 37.6,
+    "test": {
+     "recall": 93.4,
+     "fp": 20,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 98.8,
+     "stage3": 81.5
+    },
+    "fah_noise": 168.0,
+    "fah_mix": 152.0
+   },
+   "C2": {
+    "short": 41.9,
+    "test": {
+     "recall": 94.0,
+     "fp": 30,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 98.2,
+     "stage3": 85.1
+    },
+    "fah_noise": 180.0,
+    "fah_mix": 161.0
+   },
+   "C4": {
+    "short": 45.3,
+    "test": {
+     "recall": 95.2,
+     "fp": 6,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 98.8,
+     "stage3": 86.9
+    },
+    "fah_noise": 59.0,
+    "fah_mix": 61.0
+   }
+  }
+ },
+ "grid": {
+  "P1": [
+   {
+    "T": 0.9,
+    "dev_B": {
+     "recall": 98.8,
+     "fp": 94,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 96.4
+    },
+    "dev_C4": {
+     "recall": 98.4,
+     "fp": 35,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 95.2
+    },
+    "B": {
+     "short": 75.2,
+     "test": {
+      "recall": 97.2,
+      "fp": 92,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 92.3
+     },
+     "fah_noise": 343.0,
+     "fah_mix": 337.0
+    },
+    "C2": {
+     "short": 78.6,
+     "test": {
+      "recall": 98.4,
+      "fp": 113,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 95.8
+     },
+     "fah_noise": 355.0,
+     "fah_mix": 347.0
+    },
+    "C4": {
+     "short": 81.2,
+     "test": {
+      "recall": 99.6,
+      "fp": 35,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 98.8
+     },
+     "fah_noise": 170.0,
+     "fah_mix": 169.0
+    }
+   },
+   {
+    "T": 0.95,
+    "dev_B": {
+     "recall": 94.4,
+     "fp": 54,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 98.8,
+     "stage3": 84.5
+    },
+    "dev_C4": {
+     "recall": 97.6,
+     "fp": 24,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 92.9
+    },
+    "B": {
+     "short": 58.1,
+     "test": {
+      "recall": 96.0,
+      "fp": 58,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 88.7
+     },
+     "fah_noise": 261.0,
+     "fah_mix": 267.0
+    },
+    "C2": {
+     "short": 67.5,
+     "test": {
+      "recall": 97.2,
+      "fp": 85,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 92.9
+     },
+     "fah_noise": 270.0,
+     "fah_mix": 277.0
+    },
+    "C4": {
+     "short": 76.9,
+     "test": {
+      "recall": 98.2,
+      "fp": 23,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 94.6
+     },
+     "fah_noise": 121.0,
+     "fah_mix": 123.0
+    }
+   },
+   {
+    "T": 0.97,
+    "dev_B": {
+     "recall": 93.6,
+     "fp": 43,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 97.6,
+     "stage3": 83.3
+    },
+    "dev_C4": {
+     "recall": 96.8,
+     "fp": 19,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 90.5
+    },
+    "B": {
+     "short": 52.1,
+     "test": {
+      "recall": 95.2,
+      "fp": 42,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 86.3
+     },
+     "fah_noise": 215.0,
+     "fah_mix": 221.0
+    },
+    "C2": {
+     "short": 60.7,
+     "test": {
+      "recall": 96.4,
+      "fp": 67,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 90.5
+     },
+     "fah_noise": 228.0,
+     "fah_mix": 232.0
+    },
+    "C4": {
+     "short": 72.6,
+     "test": {
+      "recall": 97.4,
+      "fp": 17,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 92.3
+     },
+     "fah_noise": 95.0,
+     "fah_mix": 104.0
+    }
+   },
+   {
+    "T": 0.98,
+    "dev_B": {
+     "recall": 93.2,
+     "fp": 35,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 97.6,
+     "stage3": 83.3
+    },
+    "dev_C4": {
+     "recall": 96.8,
+     "fp": 18,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 90.5
+    },
+    "B": {
+     "short": 50.4,
+     "test": {
+      "recall": 95.0,
+      "fp": 34,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 85.7
+     },
+     "fah_noise": 185.0,
+     "fah_mix": 199.0
+    },
+    "C2": {
+     "short": 55.6,
+     "test": {
+      "recall": 95.6,
+      "fp": 51,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 88.7
+     },
+     "fah_noise": 203.0,
+     "fah_mix": 208.0
+    },
+    "C4": {
+     "short": 69.2,
+     "test": {
+      "recall": 96.8,
+      "fp": 17,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 90.5
+     },
+     "fah_noise": 84.0,
+     "fah_mix": 93.0
+    }
+   },
+   {
+    "T": 0.99,
+    "dev_B": {
+     "recall": 92.4,
+     "fp": 26,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 96.4,
+     "stage3": 82.1
+    },
+    "dev_C4": {
+     "recall": 96.4,
+     "fp": 17,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 89.3
+    },
+    "B": {
+     "short": 44.4,
+     "test": {
+      "recall": 94.2,
+      "fp": 26,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 83.3
+     },
+     "fah_noise": 163.0,
+     "fah_mix": 165.0
+    },
+    "C2": {
+     "short": 48.7,
+     "test": {
+      "recall": 95.0,
+      "fp": 37,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 97.6,
+      "stage3": 87.5
+     },
+     "fah_noise": 176.0,
+     "fah_mix": 174.0
+    },
+    "C4": {
+     "short": 65.8,
+     "test": {
+      "recall": 96.8,
+      "fp": 14,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 90.5
+     },
+     "fah_noise": 69.0,
+     "fah_mix": 75.0
+    }
+   },
+   {
+    "T": 0.995,
+    "dev_B": {
+     "recall": 92.0,
+     "fp": 18,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 96.4,
+     "stage3": 81.0
+    },
+    "dev_C4": {
+     "recall": 96.4,
+     "fp": 15,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 89.3
+    },
+    "B": {
+     "short": 42.7,
+     "test": {
+      "recall": 93.6,
+      "fp": 21,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 81.5
+     },
+     "fah_noise": 158.0,
+     "fah_mix": 155.0
+    },
+    "C2": {
+     "short": 45.3,
+     "test": {
+      "recall": 94.4,
+      "fp": 32,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 97.6,
+      "stage3": 85.7
+     },
+     "fah_noise": 168.0,
+     "fah_mix": 159.0
+    },
+    "C4": {
+     "short": 62.4,
+     "test": {
+      "recall": 96.6,
+      "fp": 11,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 90.5
+     },
+     "fah_noise": 64.0,
+     "fah_mix": 67.0
+    }
+   },
+   {
+    "T": 0.998,
+    "dev_B": {
+     "recall": 91.2,
+     "fp": 14,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 96.4,
+     "stage3": 78.6
+    },
+    "dev_C4": {
+     "recall": 96.0,
+     "fp": 13,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 88.1
+    },
+    "B": {
+     "short": 37.6,
+     "test": {
+      "recall": 93.4,
+      "fp": 20,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 81.0
+     },
+     "fah_noise": 153.0,
+     "fah_mix": 143.0
+    },
+    "C2": {
+     "short": 38.5,
+     "test": {
+      "recall": 93.4,
+      "fp": 29,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 96.4,
+      "stage3": 83.9
+     },
+     "fah_noise": 163.0,
+     "fah_mix": 149.0
+    },
+    "C4": {
+     "short": 56.4,
+     "test": {
+      "recall": 95.6,
+      "fp": 8,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 87.5
+     },
+     "fah_noise": 61.0,
+     "fah_mix": 61.0
+    }
+   },
+   {
+    "T": 0.999,
+    "dev_B": {
+     "recall": 91.2,
+     "fp": 13,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 96.4,
+     "stage3": 78.6
+    },
+    "dev_C4": {
+     "recall": 95.6,
+     "fp": 11,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 86.9
+    },
+    "B": {
+     "short": 35.0,
+     "test": {
+      "recall": 93.0,
+      "fp": 19,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 79.8
+     },
+     "fah_noise": 148.0,
+     "fah_mix": 137.0
+    },
+    "C2": {
+     "short": 38.5,
+     "test": {
+      "recall": 93.4,
+      "fp": 27,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 96.4,
+      "stage3": 83.9
+     },
+     "fah_noise": 161.0,
+     "fah_mix": 143.0
+    },
+    "C4": {
+     "short": 54.7,
+     "test": {
+      "recall": 95.4,
+      "fp": 6,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 87.5
+     },
+     "fah_noise": 59.0,
+     "fah_mix": 60.0
+    }
+   }
+  ],
+  "U1": [
+   {
+    "T": 0.9,
+    "dev_B": {
+     "recall": 98.0,
+     "fp": 127,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 94.0
+    },
+    "dev_C4": {
+     "recall": 98.8,
+     "fp": 57,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 96.4
+    },
+    "B": {
+     "short": 82.9,
+     "test": {
+      "recall": 98.4,
+      "fp": 119,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 95.2
+     },
+     "fah_noise": 383.0,
+     "fah_mix": 354.0
+    },
+    "C2": {
+     "short": 82.9,
+     "test": {
+      "recall": 98.8,
+      "fp": 150,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 96.4
+     },
+     "fah_noise": 391.0,
+     "fah_mix": 359.0
+    },
+    "C4": {
+     "short": 83.8,
+     "test": {
+      "recall": 99.6,
+      "fp": 51,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 98.8
+     },
+     "fah_noise": 226.0,
+     "fah_mix": 213.0
+    }
+   },
+   {
+    "T": 0.95,
+    "dev_B": {
+     "recall": 95.2,
+     "fp": 85,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 98.8,
+     "stage3": 86.9
+    },
+    "dev_C4": {
+     "recall": 98.4,
+     "fp": 39,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 95.2
+    },
+    "B": {
+     "short": 71.8,
+     "test": {
+      "recall": 97.2,
+      "fp": 77,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 92.3
+     },
+     "fah_noise": 320.0,
+     "fah_mix": 293.0
+    },
+    "C2": {
+     "short": 72.6,
+     "test": {
+      "recall": 98.4,
+      "fp": 102,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 95.8
+     },
+     "fah_noise": 335.0,
+     "fah_mix": 302.0
+    },
+    "C4": {
+     "short": 75.2,
+     "test": {
+      "recall": 99.0,
+      "fp": 34,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 97.0
+     },
+     "fah_noise": 167.0,
+     "fah_mix": 159.0
+    }
+   },
+   {
+    "T": 0.97,
+    "dev_B": {
+     "recall": 93.2,
+     "fp": 62,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 97.6,
+     "stage3": 82.1
+    },
+    "dev_C4": {
+     "recall": 97.2,
+     "fp": 32,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 91.7
+    },
+    "B": {
+     "short": 58.1,
+     "test": {
+      "recall": 96.8,
+      "fp": 56,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 91.1
+     },
+     "fah_noise": 274.0,
+     "fah_mix": 249.0
+    },
+    "C2": {
+     "short": 65.8,
+     "test": {
+      "recall": 96.8,
+      "fp": 81,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 92.3
+     },
+     "fah_noise": 292.0,
+     "fah_mix": 267.0
+    },
+    "C4": {
+     "short": 74.4,
+     "test": {
+      "recall": 98.4,
+      "fp": 23,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 95.2
+     },
+     "fah_noise": 140.0,
+     "fah_mix": 136.0
+    }
+   },
+   {
+    "T": 0.98,
+    "dev_B": {
+     "recall": 93.2,
+     "fp": 56,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 97.6,
+     "stage3": 82.1
+    },
+    "dev_C4": {
+     "recall": 97.2,
+     "fp": 27,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 91.7
+    },
+    "B": {
+     "short": 54.7,
+     "test": {
+      "recall": 96.2,
+      "fp": 49,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 89.3
+     },
+     "fah_noise": 242.0,
+     "fah_mix": 221.0
+    },
+    "C2": {
+     "short": 59.0,
+     "test": {
+      "recall": 96.4,
+      "fp": 68,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 91.1
+     },
+     "fah_noise": 253.0,
+     "fah_mix": 234.0
+    },
+    "C4": {
+     "short": 73.5,
+     "test": {
+      "recall": 98.0,
+      "fp": 21,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 94.0
+     },
+     "fah_noise": 125.0,
+     "fah_mix": 124.0
+    }
+   },
+   {
+    "T": 0.99,
+    "dev_B": {
+     "recall": 92.8,
+     "fp": 43,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 97.6,
+     "stage3": 82.1
+    },
+    "dev_C4": {
+     "recall": 96.8,
+     "fp": 22,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 90.5
+    },
+    "B": {
+     "short": 47.0,
+     "test": {
+      "recall": 95.0,
+      "fp": 38,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 85.7
+     },
+     "fah_noise": 204.0,
+     "fah_mix": 190.0
+    },
+    "C2": {
+     "short": 49.6,
+     "test": {
+      "recall": 95.6,
+      "fp": 58,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 97.6,
+      "stage3": 89.3
+     },
+     "fah_noise": 220.0,
+     "fah_mix": 200.0
+    },
+    "C4": {
+     "short": 71.8,
+     "test": {
+      "recall": 97.2,
+      "fp": 17,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 91.7
+     },
+     "fah_noise": 106.0,
+     "fah_mix": 107.0
+    }
+   },
+   {
+    "T": 0.995,
+    "dev_B": {
+     "recall": 92.4,
+     "fp": 34,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 96.4,
+     "stage3": 82.1
+    },
+    "dev_C4": {
+     "recall": 96.8,
+     "fp": 19,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 90.5
+    },
+    "B": {
+     "short": 43.6,
+     "test": {
+      "recall": 94.6,
+      "fp": 29,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 84.5
+     },
+     "fah_noise": 179.0,
+     "fah_mix": 171.0
+    },
+    "C2": {
+     "short": 46.2,
+     "test": {
+      "recall": 95.4,
+      "fp": 46,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 97.6,
+      "stage3": 88.7
+     },
+     "fah_noise": 195.0,
+     "fah_mix": 180.0
+    },
+    "C4": {
+     "short": 68.4,
+     "test": {
+      "recall": 97.2,
+      "fp": 16,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 91.7
+     },
+     "fah_noise": 91.0,
+     "fah_mix": 92.0
+    }
+   },
+   {
+    "T": 0.998,
+    "dev_B": {
+     "recall": 92.4,
+     "fp": 29,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 96.4,
+     "stage3": 82.1
+    },
+    "dev_C4": {
+     "recall": 96.4,
+     "fp": 15,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 89.3
+    },
+    "B": {
+     "short": 41.0,
+     "test": {
+      "recall": 94.0,
+      "fp": 24,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 82.7
+     },
+     "fah_noise": 164.0,
+     "fah_mix": 154.0
+    },
+    "C2": {
+     "short": 41.9,
+     "test": {
+      "recall": 94.6,
+      "fp": 36,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 97.0,
+      "stage3": 86.9
+     },
+     "fah_noise": 177.0,
+     "fah_mix": 162.0
+    },
+    "C4": {
+     "short": 66.7,
+     "test": {
+      "recall": 96.8,
+      "fp": 15,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 91.1
+     },
+     "fah_noise": 75.0,
+     "fah_mix": 82.0
+    }
+   },
+   {
+    "T": 0.999,
+    "dev_B": {
+     "recall": 92.0,
+     "fp": 26,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 96.4,
+     "stage3": 81.0
+    },
+    "dev_C4": {
+     "recall": 96.4,
+     "fp": 13,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 89.3
+    },
+    "B": {
+     "short": 40.2,
+     "test": {
+      "recall": 93.8,
+      "fp": 21,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 82.1
+     },
+     "fah_noise": 157.0,
+     "fah_mix": 146.0
+    },
+    "C2": {
+     "short": 41.0,
+     "test": {
+      "recall": 94.4,
+      "fp": 31,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 97.0,
+      "stage3": 86.3
+     },
+     "fah_noise": 170.0,
+     "fah_mix": 152.0
+    },
+    "C4": {
+     "short": 64.1,
+     "test": {
+      "recall": 96.4,
+      "fp": 10,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 89.9
+     },
+     "fah_noise": 72.0,
+     "fah_mix": 73.0
+    }
+   }
+  ],
+  "P2": [
+   {
+    "T": 0.9,
+    "dev_B": {
+     "recall": 94.0,
+     "fp": 35,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 97.6,
+     "stage3": 84.5
+    },
+    "dev_C4": {
+     "recall": 98.0,
+     "fp": 22,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 94.0
+    },
+    "B": {
+     "short": 52.1,
+     "test": {
+      "recall": 94.8,
+      "fp": 34,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 85.1
+     },
+     "fah_noise": 248.0,
+     "fah_mix": 233.0
+    },
+    "C2": {
+     "short": 58.1,
+     "test": {
+      "recall": 96.6,
+      "fp": 50,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 91.1
+     },
+     "fah_noise": 255.0,
+     "fah_mix": 240.0
+    },
+    "C4": {
+     "short": 70.9,
+     "test": {
+      "recall": 98.0,
+      "fp": 21,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 94.0
+     },
+     "fah_noise": 133.0,
+     "fah_mix": 134.0
+    }
+   },
+   {
+    "T": 0.95,
+    "dev_B": {
+     "recall": 92.4,
+     "fp": 22,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 96.4,
+     "stage3": 81.0
+    },
+    "dev_C4": {
+     "recall": 96.8,
+     "fp": 16,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 90.5
+    },
+    "B": {
+     "short": 42.7,
+     "test": {
+      "recall": 94.0,
+      "fp": 26,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 82.7
+     },
+     "fah_noise": 187.0,
+     "fah_mix": 172.0
+    },
+    "C2": {
+     "short": 47.9,
+     "test": {
+      "recall": 95.0,
+      "fp": 40,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 86.9
+     },
+     "fah_noise": 203.0,
+     "fah_mix": 185.0
+    },
+    "C4": {
+     "short": 68.4,
+     "test": {
+      "recall": 97.2,
+      "fp": 14,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 91.7
+     },
+     "fah_noise": 98.0,
+     "fah_mix": 102.0
+    }
+   },
+   {
+    "T": 0.97,
+    "dev_B": {
+     "recall": 92.0,
+     "fp": 17,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 95.2,
+     "stage3": 81.0
+    },
+    "dev_C4": {
+     "recall": 96.8,
+     "fp": 14,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 90.5
+    },
+    "B": {
+     "short": 40.2,
+     "test": {
+      "recall": 94.0,
+      "fp": 20,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 82.7
+     },
+     "fah_noise": 170.0,
+     "fah_mix": 162.0
+    },
+    "C2": {
+     "short": 43.6,
+     "test": {
+      "recall": 94.2,
+      "fp": 27,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 97.6,
+      "stage3": 85.1
+     },
+     "fah_noise": 188.0,
+     "fah_mix": 170.0
+    },
+    "C4": {
+     "short": 63.2,
+     "test": {
+      "recall": 97.2,
+      "fp": 14,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 100.0,
+      "stage3": 91.7
+     },
+     "fah_noise": 85.0,
+     "fah_mix": 87.0
+    }
+   },
+   {
+    "T": 0.98,
+    "dev_B": {
+     "recall": 90.8,
+     "fp": 14,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 95.2,
+     "stage3": 78.6
+    },
+    "dev_C4": {
+     "recall": 96.8,
+     "fp": 14,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 100.0,
+     "stage3": 90.5
+    },
+    "B": {
+     "short": 38.5,
+     "test": {
+      "recall": 93.6,
+      "fp": 19,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 81.5
+     },
+     "fah_noise": 162.0,
+     "fah_mix": 153.0
+    },
+    "C2": {
+     "short": 41.0,
+     "test": {
+      "recall": 94.0,
+      "fp": 26,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 97.6,
+      "stage3": 84.5
+     },
+     "fah_noise": 173.0,
+     "fah_mix": 153.0
+    },
+    "C4": {
+     "short": 63.2,
+     "test": {
+      "recall": 96.4,
+      "fp": 10,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 89.9
+     },
+     "fah_noise": 78.0,
+     "fah_mix": 80.0
+    }
+   },
+   {
+    "T": 0.99,
+    "dev_B": {
+     "recall": 90.8,
+     "fp": 11,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 95.2,
+     "stage3": 78.6
+    },
+    "dev_C4": {
+     "recall": 96.0,
+     "fp": 13,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 98.8,
+     "stage3": 89.3
+    },
+    "B": {
+     "short": 35.9,
+     "test": {
+      "recall": 93.6,
+      "fp": 18,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 81.5
+     },
+     "fah_noise": 150.0,
+     "fah_mix": 141.0
+    },
+    "C2": {
+     "short": 38.5,
+     "test": {
+      "recall": 93.6,
+      "fp": 23,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 97.0,
+      "stage3": 83.9
+     },
+     "fah_noise": 164.0,
+     "fah_mix": 146.0
+    },
+    "C4": {
+     "short": 60.7,
+     "test": {
+      "recall": 96.0,
+      "fp": 8,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 88.7
+     },
+     "fah_noise": 66.0,
+     "fah_mix": 69.0
+    }
+   },
+   {
+    "T": 0.995,
+    "dev_B": {
+     "recall": 90.0,
+     "fp": 9,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 95.2,
+     "stage3": 76.2
+    },
+    "dev_C4": {
+     "recall": 96.0,
+     "fp": 10,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 98.8,
+     "stage3": 89.3
+    },
+    "B": {
+     "short": 35.0,
+     "test": {
+      "recall": 93.0,
+      "fp": 18,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 79.8
+     },
+     "fah_noise": 146.0,
+     "fah_mix": 136.0
+    },
+    "C2": {
+     "short": 37.6,
+     "test": {
+      "recall": 93.4,
+      "fp": 23,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 96.4,
+      "stage3": 83.9
+     },
+     "fah_noise": 161.0,
+     "fah_mix": 142.0
+    },
+    "C4": {
+     "short": 55.6,
+     "test": {
+      "recall": 96.0,
+      "fp": 8,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 99.4,
+      "stage3": 88.7
+     },
+     "fah_noise": 61.0,
+     "fah_mix": 63.0
+    }
+   },
+   {
+    "T": 0.998,
+    "dev_B": {
+     "recall": 90.0,
+     "fp": 9,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 95.2,
+     "stage3": 76.2
+    },
+    "dev_C4": {
+     "recall": 94.8,
+     "fp": 8,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 98.8,
+     "stage3": 85.7
+    },
+    "B": {
+     "short": 33.3,
+     "test": {
+      "recall": 92.6,
+      "fp": 18,
+      "n_normal": 250,
+      "stage1": 99.4,
+      "stage2": 98.8,
+      "stage3": 79.8
+     },
+     "fah_noise": 146.0,
+     "fah_mix": 135.0
+    },
+    "C2": {
+     "short": 36.8,
+     "test": {
+      "recall": 92.8,
+      "fp": 23,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 96.4,
+      "stage3": 82.1
+     },
+     "fah_noise": 161.0,
+     "fah_mix": 141.0
+    },
+    "C4": {
+     "short": 49.6,
+     "test": {
+      "recall": 95.4,
+      "fp": 6,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 87.5
+     },
+     "fah_noise": 60.0,
+     "fah_mix": 61.0
+    }
+   },
+   {
+    "T": 0.999,
+    "dev_B": {
+     "recall": 90.0,
+     "fp": 9,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 95.2,
+     "stage3": 76.2
+    },
+    "dev_C4": {
+     "recall": 94.8,
+     "fp": 7,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 98.8,
+     "stage3": 85.7
+    },
+    "B": {
+     "short": 33.3,
+     "test": {
+      "recall": 92.6,
+      "fp": 18,
+      "n_normal": 250,
+      "stage1": 99.4,
+      "stage2": 98.8,
+      "stage3": 79.8
+     },
+     "fah_noise": 145.0,
+     "fah_mix": 135.0
+    },
+    "C2": {
+     "short": 35.9,
+     "test": {
+      "recall": 92.8,
+      "fp": 23,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 96.4,
+      "stage3": 82.1
+     },
+     "fah_noise": 160.0,
+     "fah_mix": 141.0
+    },
+    "C4": {
+     "short": 48.7,
+     "test": {
+      "recall": 95.4,
+      "fp": 6,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 87.5
+     },
+     "fah_noise": 59.0,
+     "fah_mix": 60.0
+    }
+   }
+  ],
+  "U2": [
+   {
+    "T": 0.9,
+    "dev_B": {
+     "recall": 92.8,
+     "fp": 16,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 97.6,
+     "stage3": 82.1
+    },
+    "dev_C4": {
+     "recall": 95.2,
+     "fp": 10,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 98.8,
+     "stage3": 86.9
+    },
+    "B": {
+     "short": 47.0,
+     "test": {
+      "recall": 94.4,
+      "fp": 27,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 84.5
+     },
+     "fah_noise": 218.0,
+     "fah_mix": 197.0
+    },
+    "C2": {
+     "short": 52.1,
+     "test": {
+      "recall": 95.4,
+      "fp": 43,
+      "n_normal": 250,
+      "stage1": 99.4,
+      "stage2": 98.2,
+      "stage3": 88.7
+     },
+     "fah_noise": 227.0,
+     "fah_mix": 201.0
+    },
+    "C4": {
+     "short": 48.7,
+     "test": {
+      "recall": 95.8,
+      "fp": 8,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 88.7
+     },
+     "fah_noise": 64.0,
+     "fah_mix": 67.0
+    }
+   },
+   {
+    "T": 0.95,
+    "dev_B": {
+     "recall": 91.2,
+     "fp": 10,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 95.2,
+     "stage3": 79.8
+    },
+    "dev_C4": {
+     "recall": 94.4,
+     "fp": 8,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 97.6,
+     "stage3": 85.7
+    },
+    "B": {
+     "short": 37.6,
+     "test": {
+      "recall": 93.4,
+      "fp": 20,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 81.5
+     },
+     "fah_noise": 168.0,
+     "fah_mix": 152.0
+    },
+    "C2": {
+     "short": 41.9,
+     "test": {
+      "recall": 94.0,
+      "fp": 30,
+      "n_normal": 250,
+      "stage1": 98.8,
+      "stage2": 98.2,
+      "stage3": 85.1
+     },
+     "fah_noise": 180.0,
+     "fah_mix": 161.0
+    },
+    "C4": {
+     "short": 45.3,
+     "test": {
+      "recall": 95.2,
+      "fp": 6,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 86.9
+     },
+     "fah_noise": 59.0,
+     "fah_mix": 61.0
+    }
+   },
+   {
+    "T": 0.97,
+    "dev_B": {
+     "recall": 91.2,
+     "fp": 9,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 95.2,
+     "stage3": 79.8
+    },
+    "dev_C4": {
+     "recall": 94.0,
+     "fp": 7,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 96.4,
+     "stage3": 85.7
+    },
+    "B": {
+     "short": 36.8,
+     "test": {
+      "recall": 93.2,
+      "fp": 19,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 81.0
+     },
+     "fah_noise": 156.0,
+     "fah_mix": 144.0
+    },
+    "C2": {
+     "short": 38.5,
+     "test": {
+      "recall": 93.2,
+      "fp": 24,
+      "n_normal": 250,
+      "stage1": 98.8,
+      "stage2": 97.0,
+      "stage3": 83.9
+     },
+     "fah_noise": 167.0,
+     "fah_mix": 147.0
+    },
+    "C4": {
+     "short": 44.4,
+     "test": {
+      "recall": 95.0,
+      "fp": 6,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 86.9
+     },
+     "fah_noise": 56.0,
+     "fah_mix": 59.0
+    }
+   },
+   {
+    "T": 0.98,
+    "dev_B": {
+     "recall": 90.4,
+     "fp": 9,
+     "n_normal": 250,
+     "stage1": 98.8,
+     "stage2": 95.2,
+     "stage3": 77.4
+    },
+    "dev_C4": {
+     "recall": 94.0,
+     "fp": 7,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 96.4,
+     "stage3": 85.7
+    },
+    "B": {
+     "short": 35.9,
+     "test": {
+      "recall": 93.0,
+      "fp": 18,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 80.4
+     },
+     "fah_noise": 147.0,
+     "fah_mix": 139.0
+    },
+    "C2": {
+     "short": 36.8,
+     "test": {
+      "recall": 92.6,
+      "fp": 24,
+      "n_normal": 250,
+      "stage1": 98.8,
+      "stage2": 96.4,
+      "stage3": 82.7
+     },
+     "fah_noise": 162.0,
+     "fah_mix": 144.0
+    },
+    "C4": {
+     "short": 44.4,
+     "test": {
+      "recall": 95.0,
+      "fp": 5,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 86.9
+     },
+     "fah_noise": 56.0,
+     "fah_mix": 58.0
+    }
+   },
+   {
+    "T": 0.99,
+    "dev_B": {
+     "recall": 90.0,
+     "fp": 8,
+     "n_normal": 250,
+     "stage1": 97.6,
+     "stage2": 95.2,
+     "stage3": 77.4
+    },
+    "dev_C4": {
+     "recall": 93.6,
+     "fp": 7,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 96.4,
+     "stage3": 84.5
+    },
+    "B": {
+     "short": 33.3,
+     "test": {
+      "recall": 92.6,
+      "fp": 18,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.8,
+      "stage3": 79.2
+     },
+     "fah_noise": 144.0,
+     "fah_mix": 135.0
+    },
+    "C2": {
+     "short": 35.9,
+     "test": {
+      "recall": 92.4,
+      "fp": 24,
+      "n_normal": 250,
+      "stage1": 98.8,
+      "stage2": 95.8,
+      "stage3": 82.7
+     },
+     "fah_noise": 160.0,
+     "fah_mix": 141.0
+    },
+    "C4": {
+     "short": 44.4,
+     "test": {
+      "recall": 95.0,
+      "fp": 5,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 86.9
+     },
+     "fah_noise": 56.0,
+     "fah_mix": 58.0
+    }
+   },
+   {
+    "T": 0.995,
+    "dev_B": {
+     "recall": 89.6,
+     "fp": 8,
+     "n_normal": 250,
+     "stage1": 97.6,
+     "stage2": 95.2,
+     "stage3": 76.2
+    },
+    "dev_C4": {
+     "recall": 93.6,
+     "fp": 7,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 96.4,
+     "stage3": 84.5
+    },
+    "B": {
+     "short": 33.3,
+     "test": {
+      "recall": 92.4,
+      "fp": 18,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 79.2
+     },
+     "fah_noise": 144.0,
+     "fah_mix": 134.0
+    },
+    "C2": {
+     "short": 34.2,
+     "test": {
+      "recall": 92.4,
+      "fp": 24,
+      "n_normal": 250,
+      "stage1": 98.8,
+      "stage2": 95.8,
+      "stage3": 82.7
+     },
+     "fah_noise": 160.0,
+     "fah_mix": 141.0
+    },
+    "C4": {
+     "short": 41.0,
+     "test": {
+      "recall": 95.0,
+      "fp": 5,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 86.9
+     },
+     "fah_noise": 56.0,
+     "fah_mix": 58.0
+    }
+   },
+   {
+    "T": 0.998,
+    "dev_B": {
+     "recall": 89.6,
+     "fp": 8,
+     "n_normal": 250,
+     "stage1": 97.6,
+     "stage2": 95.2,
+     "stage3": 76.2
+    },
+    "dev_C4": {
+     "recall": 93.6,
+     "fp": 7,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 96.4,
+     "stage3": 84.5
+    },
+    "B": {
+     "short": 32.5,
+     "test": {
+      "recall": 92.2,
+      "fp": 17,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 78.6
+     },
+     "fah_noise": 143.0,
+     "fah_mix": 133.0
+    },
+    "C2": {
+     "short": 34.2,
+     "test": {
+      "recall": 92.4,
+      "fp": 22,
+      "n_normal": 250,
+      "stage1": 98.8,
+      "stage2": 95.8,
+      "stage3": 82.7
+     },
+     "fah_noise": 159.0,
+     "fah_mix": 139.0
+    },
+    "C4": {
+     "short": 41.0,
+     "test": {
+      "recall": 94.8,
+      "fp": 4,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 86.3
+     },
+     "fah_noise": 56.0,
+     "fah_mix": 58.0
+    }
+   },
+   {
+    "T": 0.999,
+    "dev_B": {
+     "recall": 89.6,
+     "fp": 8,
+     "n_normal": 250,
+     "stage1": 97.6,
+     "stage2": 95.2,
+     "stage3": 76.2
+    },
+    "dev_C4": {
+     "recall": 93.6,
+     "fp": 7,
+     "n_normal": 250,
+     "stage1": 100.0,
+     "stage2": 96.4,
+     "stage3": 84.5
+    },
+    "B": {
+     "short": 32.5,
+     "test": {
+      "recall": 92.0,
+      "fp": 17,
+      "n_normal": 250,
+      "stage1": 99.4,
+      "stage2": 98.2,
+      "stage3": 78.6
+     },
+     "fah_noise": 143.0,
+     "fah_mix": 132.0
+    },
+    "C2": {
+     "short": 34.2,
+     "test": {
+      "recall": 92.4,
+      "fp": 22,
+      "n_normal": 250,
+      "stage1": 98.8,
+      "stage2": 95.8,
+      "stage3": 82.7
+     },
+     "fah_noise": 159.0,
+     "fah_mix": 139.0
+    },
+    "C4": {
+     "short": 41.0,
+     "test": {
+      "recall": 94.8,
+      "fp": 4,
+      "n_normal": 250,
+      "stage1": 100.0,
+      "stage2": 98.2,
+      "stage3": 86.3
+     },
+     "fah_noise": 56.0,
+     "fah_mix": 58.0
+    }
+   }
+  ]
+ }
+}

@@ -1,4 +1,4 @@
-"""경로 설정 — 모든 스크립트(01~24)가 경로를 이 파일에서 읽는다. 다른 PC에서는 환경 변수로 바꾼다.
+"""경로 설정 — 모든 스크립트(01~29 · demo/)가 경로를 이 파일에서 읽는다. 다른 PC에서는 환경 변수로 바꾼다.
 BASE (= ROOT) : 이 저장소 폴더 (코드 · models/ · results/ · data/ 데이터 목록)
 DATA_ROOT     : 음원 데이터 최상위 폴더. 환경 변수 ONDEVICE_DATA_ROOT, 기본값 = 저장소의 상위 폴더
 APP           : 측정 앱 프로젝트 폴더. ONDEVICE_APP_DIR, 기본값 android_app/ (12_prep_device.py가 devdata/를 만든다)

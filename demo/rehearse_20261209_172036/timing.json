@@ -1,0 +1,15 @@
+{
+ "variant": "C4",
+ "source": "phone_speaker",
+ "vol_pct": 60,
+ "offset_dev_minus_pc_ms": null,
+ "play_start_dev_ms": 1796804020034,
+ "rec_start_dev_ms": null,
+ "tail_s": 4.0,
+ "alarms_audio_t": [
+  19.735,
+  42.654,
+  44.598,
+  47.037
+ ]
+}

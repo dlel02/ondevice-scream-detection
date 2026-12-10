@@ -34,8 +34,9 @@ THR, K = acc["rule"]["thr"], acc["rule"]["K"]
 SR, W, HOP, POOL = ev.SR, ev.W, ev.HOP, ev.POOL
 REFR_S, REFR_ALT = 5.0, (0.0, 10.0)
 STREAMS = {"noise": "stream_noise.wav", "mix": "stream_mix.wav"}
-VARIANTS = {"B": "fp32", "C2": "dint8"} if H2 else {"B": "fp32", "C2": "dint8", "C4": "c4"}   # C4는 head v1로만 측정
-SPLIT_MODELS = {"c4": "c4_backbone_logit_qat"}      # 전처리 분리형 : c3_frontend_fp32 → 본체(logit) → 시그모이드
+VARIANTS = ({"B": "fp32", "C2": "dint8"} if H2 else
+            {"B": "fp32", "C1": "fp16", "C2": "dint8", "C3M3": "c3m3", "C4": "c4"})   # C4는 head v1로만 측정, C1 · C3M3은 12/8 추가
+SPLIT_MODELS = {"c4": "c4_backbone_logit_qat", "c3m3": "c3_backbone_logit_m3"}      # 전처리 분리형 : c3_frontend_fp32 → 본체(logit) → 시그모이드
 info = json.load(open(S / "info.json", encoding="utf-8"))
 hours = info["duration_s"] / 3600
 voices = list(csv.DictReader(open(S / "voice_events.csv", encoding="utf-8-sig")))
@@ -111,6 +112,11 @@ def summarize(p, stream):
              alarms_refr={f"{x:g}s": len(alarms(p, x)) for x in REFR_ALT},
              window_above_thr=int((p >= THR).sum()),
              in_voice=sum(l["part"] == "음성 구간" for l in loc), in_noise=sum(l["part"] == "소음 구간" for l in loc), events=loc)
+    # 소음 단계별(스트림 20분 × 1 · 2 · 3단계 구간) FA/h — 경보 시각이 속한 구간으로 집계 (12/8 추가)
+    r["by_stage"] = {}
+    for z in info["zones"]:
+        n = sum(float(z["start_s"]) <= l["t_s"] < float(z["end_s"]) for l in loc)
+        r["by_stage"][str(z["stage"])] = dict(alarms=n, fa_per_h=n / ((float(z["end_s"]) - float(z["start_s"])) / 3600))
     if stream == "mix":
         hit = {l["voice"] for l in loc if "voice" in l}
         r["voices_alarmed"] = len(hit)
@@ -154,7 +160,8 @@ for v, kind in VARIANTS.items():
             if r:
                 extra = f" · 경보 난 음성 {r['voices_alarmed']}/250 (단계 {r['voices_alarmed_by_stage']})" if st == "mix" else ""
                 print(f"[{v} {src:6s} {st:5s}] 경보 {r['alarms']}회 → FA/h {r['fa_per_h']:.1f} "
-                      f"(음성 {r['in_voice']} · 소음 {r['in_noise']}, 불응 0 s {r['alarms_refr']['0s']} · 10 s {r['alarms_refr']['10s']}){extra}")
+                      f"(음성 {r['in_voice']} · 소음 {r['in_noise']}, 불응 0 s {r['alarms_refr']['0s']} · 10 s {r['alarms_refr']['10s']}){extra}"
+                      f" · 단계별 FA/h " + " / ".join(f"{x['fa_per_h']:.0f}" for x in r["by_stage"].values()))
         if f"device_vs_pc_{st}" in res:
             c = res[f"device_vs_pc_{st}"]
             print(f"[{v} 기기 vs PC {st}] 확률 차 최대 {c['max_abs_diff']:.4f} · 평균 {c['mean_abs_diff']:.5f} · 창 판정 일치 {c['window_decision_agree_pct']:.2f} %")

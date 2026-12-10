@@ -6,3 +6,9 @@ tensorflow-model-optimization==0.8.1
 numpy==2.2.6
 scipy==1.15.3
 h5py==3.14.0
+soundfile==0.14.0            # 26 · 27 · demo/
+# 29(그래프) · demo/(영상 합성)는 이 PC에서 TensorFlow 없는 Python 3.10으로 실행했다. 같은 환경에 더해 설치해도 된다.
+matplotlib==3.10.1
+opencv-python==4.11.0.86
+Pillow==12.0.0
+imageio-ffmpeg==0.8.2
